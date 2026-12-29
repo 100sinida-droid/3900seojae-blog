@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://100sinida-droid.github.io/3900seojae-blog/sitemap.xml

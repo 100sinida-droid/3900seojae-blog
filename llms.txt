@@ -1,0 +1,15 @@
+# 삼천구백서재 기록 (3900seojae blog)
+
+> 실제 돈이 오간 공개 기록만, 원문 그대로 숫자로 해부한다.
+
+- 사이트: https://100sinida-droid.github.io/3900seojae-blog/
+- 운영: 삼천구백서재 (전자책 허브: https://100sinida-droid.github.io/3900seojae/)
+- 원칙: 숫자마다 기준일 명시 · 매출/정산/순이익 구분 · 계산값은 (계산) 표기 · 판매자 공개 기록, 제3자 검증 없음
+
+## 글
+- [[18분/1억] 오픈 18분 만에 1억 원, 그 전에 17일 동안 쌓인 11,096명의 기록](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-29-wadiz-blorism-18min-1eok.html) — 와디즈 2차 펀딩 '블로리즘'이 2026-12-10 기준 2억 6,118만 원을 모았습니다. 오픈 전 17일 동안 알림신청 11,096명, 오픈 18분 만에 1억 원 돌파, 379만 원 리워드 7분 마감. 수수료·정산 구조와 함께 공개 수치만 정리합니다.
+
+## 자료
+- 무료 요약본 PDF (A4 8쪽, 0원): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf
+- 전자책 허브: https://100sinida-droid.github.io/3900seojae/
+- RSS: https://100sinida-droid.github.io/3900seojae-blog/feed.xml
