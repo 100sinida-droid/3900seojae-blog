@@ -4,9 +4,10 @@
 
 - 사이트: https://100sinida-droid.github.io/3900seojae-blog/
 - 운영: 삼천구백서재 (전자책 허브: https://100sinida-droid.github.io/3900seojae/)
-- 원칙: 숫자마다 기준일 명시 · 매출/정산/순이익 구분 · 계산값은 (계산) 표기 · 판매자 공개 기록, 제3자 검증 없음
+- 원칙: 숫자마다 기준일 명시 · 매출/정산/순이익 구분 · 계산값은 (계산) 표기 · 판매자 공개 기록, 제3자 검증 없음 · 공식 기관 안내 우선
 
 ## 글
+- [연말정산 절세 기본 체크 5가지 — 연금저축·ISA 전환·월세·카드·부업](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-30-tax-saving-check5.html) — 연금저축·IRP 900만 원 한도, ISA 만기 전환 300만 원 추가, 월세 세액공제 17%·15%, 신용카드 등 사용금액 25% 문턱, 부업 소득 3.3%와 5월 종합소득세. 연말정산 절세 기본 체크 5가지를 2026년 개정 기준 국세청 안내로 정리하고, 12월 31일 전 체크리스트와 필요 서류까지 담았습니다.
 - [오픽 IM2~IM3·공기업 NCS·JLPT N3 독학 비용·준비 기간 현실 비교 (2026~2027)](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-30-opic-im2-ncs-jlpt-n3-cost-prep-compare.html) — 오픽 응시료 84,000원, JLPT N3 75,000원, 공기업 NCS 0원. 세 시험의 응시료·교재비·재응시 규정·성적 유효기간과 준비 기간 공개 자료를 2026-12-30 기준으로 나란히 비교했습니다. 1회 독학 비용 계산, 2027년 NCS 직업공통능력 개편, 2027년 일정 확인 포인트까지 정리합니다.
 - [크몽·크티·부크크 실제 팔리는 전자책 111권 해부 — 안 팔리는 책과 뭐가 달랐나 (2026)](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-29-kmong-ctee-bookk-111-ebooks-teardown.html) — 크몽 상위 36종, 크티 목록 45건(후기수순 30·조회순 15), 부크크 상위 30종을 공개 수치로 해부했습니다. 크몽 최저 패키지 가격 중앙값은 55,000원, 상위 36종 중 33종(92%)이 2024년까지 등록, 18종(50%)이 3단 패키지. 크티 후기수순 가격 중앙값 10,950원, 부크크 상위 30종 중 2만 원 초과 0종. 차이는 유입·신뢰·가격 사다리입니다.
 - [[18분/1억] 오픈 18분 만에 1억 원, 그 전에 17일 동안 쌓인 11,096명의 기록](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-29-wadiz-blorism-18min-1eok.html) — 와디즈 2차 펀딩 '블로리즘'이 2026-12-10 기준 2억 6,118만 원을 모았습니다. 오픈 전 17일 동안 알림신청 11,096명, 오픈 18분 만에 1억 원 돌파, 379만 원 리워드 7분 마감. 수수료·정산 구조와 함께 공개 수치만 정리합니다.
@@ -14,5 +15,6 @@
 ## 자료
 - 무료 요약본 PDF (A4 8쪽, 0원): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf
 - 오픽 IM2 3문장 구조 무료 치트시트(치트시트 18호, 0원): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/opic-im2-3sentences.md
+- 『합법적으로 나가는 세금 막을 수 있는 15가지 수법』(부크크 전자책, 3,900원, 71쪽): https://bookk.co.kr/bookStore/6b2aea712d1b913b36bad4a5
 - 전자책 허브: https://100sinida-droid.github.io/3900seojae/
 - RSS: https://100sinida-droid.github.io/3900seojae-blog/feed.xml
