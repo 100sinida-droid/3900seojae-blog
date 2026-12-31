@@ -7,6 +7,7 @@
 - 원칙: 숫자마다 기준일 명시 · 매출/정산/순이익 구분 · 계산값은 (계산) 표기 · 판매자 공개 기록, 제3자 검증 없음 · 공식 기관 안내 우선
 
 ## 글
+- [NCS 수리 자주 틀리는 함정 3가지 — 일률·증가율·명제](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-31-ncs-math-traps.html) — NCS 수리에서 자주 틀리는 함정 3가지(일률·증가율·명제)를 풀이 예시와 표로 정리했습니다. 일률은 시간이 아니라 1/시간으로 더하기, 자료해석은 분모는 작년·단위 먼저, 명제는 대우만 항상 참. 시험장 시간 배분 5원칙과 30초 점검 체크리스트까지 담았습니다.
 - [OPIc IM2에서 IM3로 — 답변 구조표 한 장 정리](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-31-opic-im2-to-im3.html) — 오픽 IM2와 IM3의 차이는 문장을 잇고 예시를 붙이느냐에 있습니다. IM2 3문장 구조표(오프닝·경험·이유·마무리), IM3로 넘어가는 4가지 바꾸기, 3문장 × 10주제 치환 표, 연습 4단계 체크리스트를 한 장에 정리했습니다. 응시료 84,000원·12~15문항·40분 구성을 2026-12-29 기준으로 담았습니다.
 - [연말정산 절세 기본 체크 5가지 — 연금저축·ISA 전환·월세·카드·부업](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-30-tax-saving-check5.html) — 연금저축·IRP 900만 원 한도, ISA 만기 전환 300만 원 추가, 월세 세액공제 17%·15%, 신용카드 등 사용금액 25% 문턱, 부업 소득 3.3%와 5월 종합소득세. 연말정산 절세 기본 체크 5가지를 2026년 개정 기준 국세청 안내로 정리하고, 12월 31일 전 체크리스트와 필요 서류까지 담았습니다.
 - [오픽 IM2~IM3·공기업 NCS·JLPT N3 독학 비용·준비 기간 현실 비교 (2026~2027)](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-30-opic-im2-ncs-jlpt-n3-cost-prep-compare.html) — 오픽 응시료 84,000원, JLPT N3 75,000원, 공기업 NCS 0원. 세 시험의 응시료·교재비·재응시 규정·성적 유효기간과 준비 기간 공개 자료를 2026-12-30 기준으로 나란히 비교했습니다. 1회 독학 비용 계산, 2027년 NCS 직업공통능력 개편, 2027년 일정 확인 포인트까지 정리합니다.
@@ -16,6 +17,8 @@
 ## 자료
 - 무료 요약본 PDF (A4 8쪽, 0원): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf
 - 오픽 IM2 3문장 구조 무료 치트시트(치트시트 18호, 0원): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/opic-im2-3sentences.md
+- 대기업 인적성 시간 배분 무료 치트시트(0원): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/aptitude-time-strategy.md
+- 삼성 GSAT 무료 치트시트(0원): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/samsung-gsat.md
 - 『3문장이면 IM2는 끝난다』(부크크 전자책, 3,900원, 63쪽): https://bookk.co.kr/bookStore/6b320d41e2edf862ba642cb6
 - 『합법적으로 나가는 세금 막을 수 있는 15가지 수법』(부크크 전자책, 3,900원, 71쪽): https://bookk.co.kr/bookStore/6b2aea712d1b913b36bad4a5
 - 전자책 허브: https://100sinida-droid.github.io/3900seojae/

@@ -7,6 +7,13 @@
   <language>ko</language>
   <atom:link href="https://100sinida-droid.github.io/3900seojae-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>NCS 수리 자주 틀리는 함정 3가지 — 일률·증가율·명제</title>
+    <link>https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-31-ncs-math-traps.html</link>
+    <guid isPermaLink="true">https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-31-ncs-math-traps.html</guid>
+    <pubDate>Thu, 31 Dec 2026 03:30:00 +0000</pubDate>
+    <description>NCS 수리에서 자주 틀리는 함정 3가지(일률·증가율·명제)를 풀이 예시와 표로 정리했습니다. 일률은 시간이 아니라 1/시간으로 더하기, 자료해석은 분모는 작년·단위 먼저, 명제는 대우만 항상 참. 시험장 시간 배분 5원칙과 30초 점검 체크리스트까지 담았습니다.</description>
+  </item>
+  <item>
     <title>OPIc IM2에서 IM3로 — 답변 구조표 한 장 정리</title>
     <link>https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-31-opic-im2-to-im3.html</link>
     <guid isPermaLink="true">https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-31-opic-im2-to-im3.html</guid>
