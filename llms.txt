@@ -7,6 +7,7 @@
 - 원칙: 숫자마다 기준일 명시 · 매출/정산/순이익 구분 · 계산값은 (계산) 표기 · 판매자 공개 기록, 제3자 검증 없음 · 공식 기관 안내 우선
 
 ## 글
+- [전자책·PDF 한 권을 내 것으로 — 요약·인출 공부법](https://100sinida-droid.github.io/3900seojae-blog/posts/2027-01-01-ebook-pdf-summary-recall-method.html) — 요약의 목표는 예쁜 노트가 아니라 시험·실무에서 내용을 꺼내는 능력입니다. 다시 읽기와 꺼내기의 차이, 3분 미리보기·질문 바꾸기·인출 쓰기·확인·간격 복습의 5단계 요약·인출 공부법, JLPT 문법 예시, PDF 전자책 전용 팁 5가지, 요약 노트 양식, 흔한 실수 4가지까지 표로 정리했습니다.
 - [무료 AI로 만드는 하루 30분 학습 루틴 — 무료 4종 범위 비교와 바로 쓰는 프롬프트 5개](https://100sinida-droid.github.io/3900seojae-blog/posts/2027-01-01-free-ai-study-routine.html) — 유료 구독 없이 무료 AI(ChatGPT Free·Claude Free·Gemini 무료·Microsoft Copilot)와 인출·간격 복습 연구를 바탕으로 하루 30분 학습 루틴을 표로 정리했습니다. 시간대별 할 일과 프롬프트 예시, 바로 쓰는 프롬프트 5개, 무료 한도 아끼는 법 5가지, 이렇게 쓰면 안 되는 5가지까지 담았습니다.
 - [JLPT N3 헷갈리는 문형 비교표 — そうだ·らしい·みたいだ·はずだ·かもしれない](https://100sinida-droid.github.io/3900seojae-blog/posts/2027-01-01-jlpt-n3-confusing-grammar.html) — JLPT N3에서 헷갈리는 추측·양태 문형 5종(そうだ·らしい·みたいだ·はずだ·かもしれない)과 비슷한 쌍 6쌍을 비교표로 정리했습니다. 접속 함정 2가지, N3 수준 함정 문제와 해설, 30초 구분 체크리스트, 2027년 시험 일정 확인 포인트까지 담았습니다.
 - [NCS 수리 자주 틀리는 함정 3가지 — 일률·증가율·명제](https://100sinida-droid.github.io/3900seojae-blog/posts/2026-12-31-ncs-math-traps.html) — NCS 수리에서 자주 틀리는 함정 3가지(일률·증가율·명제)를 풀이 예시와 표로 정리했습니다. 일률은 시간이 아니라 1/시간으로 더하기, 자료해석은 분모는 작년·단위 먼저, 명제는 대우만 항상 참. 시험장 시간 배분 5원칙과 30초 점검 체크리스트까지 담았습니다.
@@ -18,6 +19,7 @@
 
 ## 자료
 - 무료 요약본 PDF (A4 8쪽, 0원): https://100sinida-droid.github.io/3900seojae/free/ai-cases-20-summary.pdf
+- 0원 요약집 「다시 사게 만든 5가지 구조 — 공개 매출 12건 핵심 맛보기」(A4 14쪽, 0원): https://ctee.kr/item/store/147872
 - 무료 시험 치트시트 18종 목차(0원): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/README.md
 - 오픽 IM2 3문장 구조 무료 치트시트(치트시트 18호, 0원): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/opic-im2-3sentences.md
 - 대기업 인적성 시간 배분 무료 치트시트(0원): https://100sinida-droid.github.io/3900seojae/CHEATSHEETS/aptitude-time-strategy.md
